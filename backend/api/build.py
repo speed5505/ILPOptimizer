@@ -1,8 +1,8 @@
 from fastapi import APIRouter, HTTPException
-from backend.storage.storeBuild import store_equation_data, get_stored_data
-from backend.core.setup import arrangeVars, computeSolution
-from backend.core.errorHandling import checkEquations, checkCostFunction
-from backend.schemas import BuildData
+from storage.storeBuild import store_equation_data, get_stored_data
+from core.setup import arrangeVars, computeSolution
+from core.errorHandling import checkEquations, checkCostFunction
+from schemas import BuildData
 from typing import Tuple
 
 router = APIRouter()

@@ -1,6 +1,6 @@
 from fastapi import FastAPI
-from backend.api.testapi import router as testapi_router
-from backend.api.build import router as build_router
+from api.testapi import router as testapi_router
+from api.build import router as build_router
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()

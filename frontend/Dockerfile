@@ -1,5 +1,5 @@
-# Use official Node image
-FROM node:20.19.3
+# Use official Node LTS image
+FROM node:20
 
 # Set working directory
 WORKDIR /app
@@ -7,8 +7,8 @@ WORKDIR /app
 # Copy package files first to leverage Docker cache
 COPY package*.json ./
 
-# Remove lockfile and node_modules just in case, then install dependencies
-RUN rm -f package-lock.json && npm install
+# Install dependencies and rebuild esbuild for the correct platform
+RUN npm install && npm rebuild esbuild
 
 # Copy the rest of the frontend files
 COPY . .
@@ -16,5 +16,5 @@ COPY . .
 # Expose Vite dev server port
 EXPOSE 5173
 
-# Start development server
+# Start Vite dev server
 CMD ["npm", "run", "dev"]

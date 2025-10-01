@@ -18,3 +18,8 @@ __pycache__/
 # Build/dist
 dist/
 build/
+
+todos.txt
+
+# Local test DB (do not commit)
+backend/testdb.py

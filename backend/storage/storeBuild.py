@@ -1,5 +1,5 @@
-from backend.schemas import BuildData
-from backend.core.setup import checkPolynomial
+from schemas import BuildData
+from core.setup import checkPolynomial
 
 user_data_storage = {} 
 
